@@ -14,16 +14,7 @@
 
 - 🎓 BMath (Statistics/Data Science)
 
-- 🔬 Currently exploring topics in **timeseries forecasting**, **geostatistics**, and **agentic AI workflows**
-
-- 🎨 Occasionally dabble in Blender
----
-
-🧠 **What I’m Working On**
-
-- Public transit lateness forecasting with **ChronosT5 and NSW transport data**
-
-- PyTorch-based **neural nets** to predict loan defaults
+- 🔬 Currently exploring topics in **timeseries**, **geostatistics**, and **agentic AI**
 
 ---
 
