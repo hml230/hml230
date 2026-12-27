@@ -1,4 +1,3 @@
-<h1 align="center">Hi, I'm Lyle 👋</h1>
 <h3 align="center">Statistics • AI/ML • Sydney, AU</h3>
   <a href="https://www.linkedin.com/in/minh-hy-le/" target="_blank">
     <img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=flat&logo=linkedin&logoColor=white"/>
