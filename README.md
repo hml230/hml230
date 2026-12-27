@@ -49,11 +49,3 @@
     <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/>
   </a>
 </p>
-
----
-
-📊 **GitHub Stats**
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hml230&show_icons=true&hide=stars&count_private=true&theme=react" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hml230&layout=compact&theme=react&langs_count=10" />
-</p>
